@@ -4,9 +4,9 @@
 
 <br/>
 
-<a href="https://lolabot.xyz"><img src="https://img.shields.io/badge/lolabot.xyz-ff4fa3?style=for-the-badge&logo=discord&logoColor=white" /></a>
-<a href="https://helloat.xyz"><img src="https://img.shields.io/badge/portfolio-8b5cff?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=godlyy&style=for-the-badge&color=ff4fa3&label=VISITORS" />
+<a href="https://lolabot.xyz"><img src="https://img.shields.io/badge/lolabot.xyz-000000?style=for-the-badge&logo=discord&logoColor=white" /></a>
+<a href="https://helloat.xyz"><img src="https://img.shields.io/badge/portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=godlyymade&style=for-the-badge&color=000000&label=VISITORS" />
 
 <br/><br/>
 
@@ -22,6 +22,6 @@
 
 <br/><br/>
 
-<sub>built different · running on caffeine and discord.js</sub>
+<sub>神 · built different · running on caffeine and discord.js</sub>
 
 </div>
