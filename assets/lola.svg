@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="210" viewBox="0 0 820 210">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a0b2e"/><stop offset="1" stop-color="#2a0a24"/>
+    </linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ff4fa3"/>
+    </linearGradient>
+    <filter id="g"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    .title { font: 900 46px 'Segoe UI', Arial, sans-serif; letter-spacing: 3px; }
+    .desc  { font: 500 17px 'Segoe UI', Arial, sans-serif; fill: #d9d2ee; }
+    .chip  { font: 600 14px 'Fira Code', Consolas, monospace; fill: #ff4fa3; }
+    .role  { font: 700 13px 'Fira Code', Consolas, monospace; fill: #8b5cff; letter-spacing: 2px; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 740px 70px; }
+    @keyframes pulse { 0%,100% { opacity: .35; transform: scale(1); } 50% { opacity: .9; transform: scale(1.15); } }
+  </style>
+  <rect width="820" height="210" rx="16" fill="url(#bg)"/>
+  <rect width="820" height="210" rx="16" fill="none" stroke="#ff4fa3" stroke-opacity=".45" stroke-width="2"/>
+  <circle class="pulse" cx="740" cy="70" r="34" fill="#ff4fa3" filter="url(#g)"/>
+  <circle cx="740" cy="70" r="22" fill="#ff4fa3"/>
+
+  <text class="role" x="32" y="42">LEAD DEV · MANAGER</text>
+  <text class="title" x="30" y="94" fill="url(#t)" filter="url(#g)">LOLA</text>
+  <text class="desc" x="32" y="126">moderation + community bot for 18+ SFW discord servers</text>
+
+  <rect x="32" y="148" width="132" height="32" rx="16" fill="#ff4fa3" fill-opacity=".12" stroke="#ff4fa3" stroke-opacity=".5"/>
+  <text class="chip" x="98" y="169" text-anchor="middle">18+ verify</text>
+  <rect x="176" y="148" width="190" height="32" rx="16" fill="#ff4fa3" fill-opacity=".12" stroke="#ff4fa3" stroke-opacity=".5"/>
+  <text class="chip" x="271" y="169" text-anchor="middle">per-server branding</text>
+  <rect x="378" y="148" width="112" height="32" rx="16" fill="#ff4fa3" fill-opacity=".12" stroke="#ff4fa3" stroke-opacity=".5"/>
+  <text class="chip" x="434" y="169" text-anchor="middle">"," prefix</text>
+  <text class="chip" x="788" y="169" text-anchor="end" style="fill:#d9d2ee">lolabot.xyz →</text>
+</svg>

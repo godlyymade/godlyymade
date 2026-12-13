@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330">
+  <style>
+    text { font: 16px 'Fira Code', Consolas, Menlo, monospace; }
+    .p { fill: #ff4fa3; } .c { fill: #e9e3ff; } .o { fill: #9aa0b4; } .h { fill: #8b5cff; }
+    .l { opacity: 0; animation: show .01s forwards; }
+    .l1 { animation-delay: .4s; } .l2 { animation-delay: 1.0s; } .l3 { animation-delay: 1.8s; }
+    .l4 { animation-delay: 2.4s; } .l5 { animation-delay: 3.2s; } .l6 { animation-delay: 3.8s; }
+    .l7 { animation-delay: 4.6s; } .l8 { animation-delay: 5.2s; } .l9 { animation-delay: 6.0s; }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <rect width="820" height="330" rx="16" fill="#0b0716"/>
+  <rect width="820" height="330" rx="16" fill="none" stroke="#ff4fa3" stroke-opacity=".45" stroke-width="2"/>
+  <rect width="820" height="40" rx="16" fill="#140c26"/>
+  <rect y="24" width="820" height="16" fill="#140c26"/>
+  <circle cx="26" cy="20" r="6" fill="#ff5f57"/><circle cx="46" cy="20" r="6" fill="#febc2e"/><circle cx="66" cy="20" r="6" fill="#28c840"/>
+  <text x="410" y="25" text-anchor="middle" class="o" style="font-size:13px">godlyy@lola: ~</text>
+
+  <text class="l l1" x="28" y="80"><tspan class="p">❯ </tspan><tspan class="c">whoami</tspan></text>
+  <text class="l l2" x="28" y="106"><tspan class="h">godlyy</tspan></text>
+
+  <text class="l l3" x="28" y="146"><tspan class="p">❯ </tspan><tspan class="c">cat role.txt</tspan></text>
+  <text class="l l4" x="28" y="172"><tspan class="o">lead developer &amp; manager @ </tspan><tspan class="p">lolabot.xyz</tspan></text>
+
+  <text class="l l5" x="28" y="212"><tspan class="p">❯ </tspan><tspan class="c">ls ./stack</tspan></text>
+  <text class="l l6" x="28" y="238"><tspan class="h">typescript  node  discord.js  next.js  python  c#  lua</tspan></text>
+
+  <text class="l l7" x="28" y="278"><tspan class="p">❯ </tspan><tspan class="c">echo $STATUS</tspan></text>
+  <text class="l l8" x="28" y="304"><tspan class="o">shipping lola updates, probably at 3am</tspan></text>
+  <text class="l l9" x="400" y="304"><tspan class="p cur">█</tspan></text>
+</svg>
